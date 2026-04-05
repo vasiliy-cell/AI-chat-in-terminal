@@ -1,0 +1,15 @@
+api_key.txt
+myenv
+# virtual environment
+myenv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# distribution / packaging
+*.egg-info/
+*.dist-info/
+
+# API keys
+api_key.txt
